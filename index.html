@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Integrated Traffic Dashboard</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            @apply bg-gray-900 text-gray-100;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+    <!-- Header Section -->
+    <header class="w-full bg-gray-800 p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-teal-400">AI Traffic Management Dashboard</h1>
+            <nav>
+                <a href="#" class="text-sm font-medium hover:text-white transition-colors duration-200">Admin Panel</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container mx-auto my-8 p-4 md:p-8 flex-grow">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Camera Feed & Stats Card 1 -->
+            <div class="bg-gray-800 rounded-2xl shadow-xl p-4 transition-transform transform hover:scale-105 duration-300">
+                <h2 class="text-xl font-semibold mb-3 text-white">Camera 1 (Hotspot A)</h2>
+                <!-- Placeholder for video feed -->
+                <div class="w-full h-48 bg-gray-700 rounded-xl mb-3 flex items-center justify-center">
+                    <span class="text-gray-400 text-sm">Video Feed Placeholder</span>
+                </div>
+                <!-- Live Stats -->
+                <div class="bg-gray-700 p-3 rounded-lg flex items-center justify-between">
+                    <span class="text-sm text-gray-300">Current Cars:</span>
+                    <span class="text-xl font-bold text-yellow-400">12</span>
+                </div>
+            </div>
+
+            <!-- Camera Feed & Stats Card 2 -->
+            <div class="bg-gray-800 rounded-2xl shadow-xl p-4 transition-transform transform hover:scale-105 duration-300">
+                <h2 class="text-xl font-semibold mb-3 text-white">Camera 2 (Hotspot B)</h2>
+                <!-- Placeholder for video feed -->
+                <div class="w-full h-48 bg-gray-700 rounded-xl mb-3 flex items-center justify-center">
+                    <span class="text-gray-400 text-sm">Video Feed Placeholder</span>
+                </div>
+                <!-- Live Stats -->
+                <div class="bg-gray-700 p-3 rounded-lg flex items-center justify-between">
+                    <span class="text-sm text-gray-300">Current Cars:</span>
+                    <span class="text-xl font-bold text-yellow-400">7</span>
+                </div>
+            </div>
+
+            <!-- Camera Feed & Stats Card 3 -->
+            <div class="bg-gray-800 rounded-2xl shadow-xl p-4 transition-transform transform hover:scale-105 duration-300">
+                <h2 class="text-xl font-semibold mb-3 text-white">Camera 3 (Hotspot C)</h2>
+                <!-- Placeholder for video feed -->
+                <div class="w-full h-48 bg-gray-700 rounded-xl mb-3 flex items-center justify-center">
+                    <span class="text-gray-400 text-sm">Video Feed Placeholder</span>
+                </div>
+                <!-- Live Stats -->
+                <div class="bg-gray-700 p-3 rounded-lg flex items-center justify-between">
+                    <span class="text-sm text-gray-300">Current Cars:</span>
+                    <span class="text-xl font-bold text-yellow-400">9</span>
+                </div>
+            </div>
+
+            <!-- Camera Feed & Stats Card 4 -->
+            <div class="bg-gray-800 rounded-2xl shadow-xl p-4 transition-transform transform hover:scale-105 duration-300">
+                <h2 class="text-xl font-semibold mb-3 text-white">Camera 4 (Hotspot D)</h2>
+                <!-- Placeholder for video feed -->
+                <div class="w-full h-48 bg-gray-700 rounded-xl mb-3 flex items-center justify-center">
+                    <span class="text-gray-400 text-sm">Video Feed Placeholder</span>
+                </div>
+                <!-- Live Stats -->
+                <div class="bg-gray-700 p-3 rounded-lg flex items-center justify-between">
+                    <span class="text-sm text-gray-300">Current Cars:</span>
+                    <span class="text-xl font-bold text-yellow-400">24</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- System Status & Controls Section -->
+        <div class="mt-8 bg-gray-800 rounded-2xl shadow-xl p-6">
+            <h2 class="text-2xl font-bold text-teal-400 mb-4">System Controls & Status</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Status Panel -->
+                <div class="bg-gray-700 p-4 rounded-xl">
+                    <h3 class="text-lg font-medium mb-2 text-white">Overall System Status</h3>
+                    <p class="text-sm text-gray-300">AI Model: <span class="text-green-400 font-semibold">Running (YOLO)</span></p>
+                    <p class="text-sm text-gray-300">Hardware: <span class="text-green-400 font-semibold">Online</span></p>
+                    <p class="text-sm text-gray-300">Last Update: <span class="text-gray-400 font-semibold">3 seconds ago</span></p>
+                </div>
+                <!-- Control Panel Placeholder -->
+                <div class="bg-gray-700 p-4 rounded-xl">
+                    <h3 class="text-lg font-medium mb-2 text-white">Manual Intervention</h3>
+                    <p class="text-sm text-gray-300 mb-2">Adjust traffic light settings based on real-time data.</p>
+                    <button class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition-colors duration-200">
+                        Trigger Emergency Protocol
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="w-full bg-gray-800 p-4 text-center text-sm text-gray-500 mt-8">
+        © 2023 AI Traffic Management. All rights reserved.
+    </footer>
+</body>
+</html>
